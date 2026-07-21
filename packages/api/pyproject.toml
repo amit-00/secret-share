@@ -1,0 +1,15 @@
+[project]
+name = "api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.139.2",
+    "python-dotenv>=1.0.1",
+    "secret_share",
+    "uvicorn>=0.34.0",
+]
+
+[tool.uv.sources]
+secret_share = { workspace = true }

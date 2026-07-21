@@ -3,7 +3,7 @@ from cryptography.fernet import Fernet
 
 def encrypt_secret(secret_value: str, encrypt_key: str):
     f = Fernet(encrypt_key)
-    secret_bytes = bytes(secret_value)
+    secret_bytes = secret_value.encode()
     encrypted = f.encrypt(secret_bytes)
 
     return encrypted
